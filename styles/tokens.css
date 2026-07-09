@@ -1,0 +1,23 @@
+:root {
+  --paper: #f5f5f7;
+  --paper-deep: #ececf0;
+  --ink: #1d1d1f;
+  --muted: #6e6e73;
+  --line: rgba(29, 29, 31, 0.13);
+  --pink: #f26091;
+  --pink-soft: #f78fb2;
+  --pink-pale: #ffd7e4;
+  --white: #ffffff;
+  --cyan-pale: #d8f7fb;
+  --cyan-soft: #84deea;
+  --cyan: #29bed4;
+  --header-height: 4.5rem;
+  --shell: min(92vw, 90rem);
+  --radius-small: 0.9rem;
+  --radius-medium: 1.6rem;
+  --radius-large: 2.5rem;
+  --shadow-soft: 0 1.5rem 4rem rgba(29, 29, 31, 0.1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-sans: Inter, "SF Pro Display", "SF Pro Text", "PingFang TC",
+    "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+}

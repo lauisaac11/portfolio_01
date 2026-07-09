@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f5f7">
+    <meta name="description" content="劉俊興 Isaac Lau Jun Xing，視覺傳達設計師作品集" data-i18n-content="meta.description">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="劉俊興作品集｜視覺傳達設計師" data-i18n-content="meta.title">
+    <meta property="og:description" content="品牌、圖像、空間與數位體驗作品" data-i18n-content="meta.ogDescription">
+    <meta property="og:image" content="assets/images/tender_design/152375.webp">
+    <title>劉俊興作品集｜視覺傳達設計師</title>
+    <link rel="stylesheet" href="styles/tokens.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/motion.css">
+    <script defer src="scripts/app.bundle.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="navigation.skip">跳至主要內容</a>
+
+    <header class="site-header" data-site-header>
+      <div class="site-header__inner">
+        <a class="brand pixel-action" href="#home" aria-label="Isaac Lau Jun Xing">
+          <img src="assets/images/my_logo.png" alt="" width="285" height="264">
+        </a>
+
+        <button
+          class="menu-toggle pixel-action"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          data-menu-toggle
+          data-i18n-aria="navigation.menu"
+        >
+          <span></span><span></span>
+        </button>
+
+        <nav
+          class="primary-navigation"
+          id="primary-navigation"
+          aria-label="主要導覽"
+          data-i18n-aria="navigation.label"
+          data-navigation
+        >
+          <a href="#work" data-nav-link data-i18n="navigation.work">作品</a>
+          <a href="#about" data-nav-link data-i18n="navigation.about">關於</a>
+          <a href="#contact" data-nav-link data-i18n="navigation.contact">聯絡</a>
+        </nav>
+
+        <div class="locale-switcher" aria-label="語言" data-i18n-aria="navigation.language">
+          <button type="button" class="pixel-action is-active" data-locale="zh-TW" aria-pressed="true">中</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="pixel-action" data-locale="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero__copy" data-reveal>
+          <h1 id="hero-title">
+            <span class="hero__name" data-profile-name>劉俊興</span>
+            <span class="hero__role" data-profile-role>視覺傳達設計師</span>
+          </h1>
+          <p class="hero__intro" data-i18n="hero.introduction">
+            把概念轉譯成品牌、圖像與空間中的清晰體驗
+          </p>
+          <div class="hero__actions">
+            <a class="button button--dark pixel-action" href="#work" data-i18n="hero.viewWork">瀏覽作品</a>
+            <a
+              class="button button--light pixel-action"
+              href="assets/resume/isaac-lau-jun-xing-resume.pdf"
+              target="_blank"
+              rel="noopener"
+              data-i18n="hero.resume"
+            >查看履歷</a>
+          </div>
+        </div>
+
+        <button
+          class="featured-project pixel-action"
+          type="button"
+          data-open-item="lightyear-1"
+          aria-label="開啟立在光年專案"
+          data-i18n-aria="hero.featuredAria"
+          data-featured-project
+          data-reveal
+        >
+          <span class="featured-project__media">
+            <img
+              src="assets/images/tender_design/152375.webp"
+              alt="2026 臺北捷運燈飾案立在光年場地實拍"
+              data-i18n-alt="hero.featuredAlt"
+              width="1477"
+              height="1108"
+              fetchpriority="high"
+            >
+          </span>
+          <span class="featured-project__shade"></span>
+          <span class="featured-project__content">
+            <span class="featured-project__label" data-i18n="hero.featured">主打專案</span>
+            <strong data-i18n="hero.featuredTitle">立在光年</strong>
+            <span data-i18n="hero.featuredMeta">2026 臺北捷運燈飾案</span>
+            <span class="featured-project__duty" data-i18n="hero.featuredDuty">
+              主視覺延伸・場景效果圖・燈飾設計
+            </span>
+            <span class="featured-project__open">
+              <span data-i18n="hero.openProject">開啟專案</span>
+              <span aria-hidden="true">↗</span>
+            </span>
+          </span>
+        </button>
+      </section>
+
+      <section class="work-intro section-shell" id="work" aria-labelledby="work-title">
+        <p class="eyebrow" data-i18n="work.eyebrow" data-reveal>精選作品</p>
+        <h2 id="work-title" data-i18n="work.title" data-reveal>
+          設計不是裝飾，而是讓想法被看見
+        </h2>
+      </section>
+
+      <section class="portfolio-section" id="character-design" aria-labelledby="character-design-title">
+        <div class="section-shell portfolio-section__heading" data-section-heading="character-design"></div>
+        <div class="gallery" data-gallery="character-design"></div>
+      </section>
+
+      <section class="portfolio-section portfolio-section--tint" id="poster-design" aria-labelledby="poster-design-title">
+        <div class="section-shell portfolio-section__heading" data-section-heading="poster-design"></div>
+        <div class="gallery" data-gallery="poster-design"></div>
+      </section>
+
+      <section class="portfolio-section portfolio-section--feature" id="lightyear" aria-labelledby="lightyear-title">
+        <div class="section-shell portfolio-section__heading" data-section-heading="lightyear"></div>
+        <div class="gallery gallery--wide" data-gallery="lightyear"></div>
+      </section>
+
+      <section class="portfolio-section" id="lettering" aria-labelledby="lettering-title">
+        <div class="section-shell portfolio-section__heading" data-section-heading="lettering"></div>
+        <div class="gallery gallery--single" data-gallery="lettering"></div>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="about__lead" data-reveal>
+          <p class="eyebrow" data-i18n="about.eyebrow">關於我</p>
+          <h2 id="about-title" data-i18n="about.title">
+            讓資訊有秩序，也讓畫面保有個性
+          </h2>
+        </div>
+        <div class="about__content">
+          <figure class="about__portrait" data-reveal aria-hidden="true">
+            <video
+              class="about__portrait-video"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              tabindex="-1"
+            >
+              <source
+                src="assets/videos/about-portrait.mp4"
+                type="video/mp4"
+              >
+            </video>
+          </figure>
+          <p class="about__bio" data-profile-bio data-reveal></p>
+          <dl class="about__details" data-reveal>
+            <div>
+              <dt data-i18n="about.skillsLabel">專業工具</dt>
+              <dd data-i18n="about.skills"></dd>
+            </div>
+            <div>
+              <dt data-i18n="about.educationLabel">學歷</dt>
+              <dd data-i18n="about.education"></dd>
+            </div>
+            <div>
+              <dt data-i18n="about.recognitionLabel">證照與經歷</dt>
+              <dd data-i18n="about.recognition"></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact__glow" aria-hidden="true"></div>
+        <div class="section-shell contact__inner">
+          <p class="eyebrow" data-i18n="contact.eyebrow" data-reveal>一起合作</p>
+          <h2 id="contact-title" data-i18n="contact.title" data-reveal>
+            有一個值得被看見的想法嗎？
+          </h2>
+          <p class="contact__body" data-i18n="contact.body" data-reveal></p>
+          <a class="contact__email pixel-action" href="mailto:isaaclaujx@gmail.com" data-reveal>
+            isaaclaujx@gmail.com
+          </a>
+          <div class="contact__actions" data-reveal>
+            <button class="button button--white pixel-action" type="button" data-copy-email data-i18n="contact.copy">
+              複製信箱
+            </button>
+            <a
+              class="button button--ghost pixel-action"
+              href="assets/resume/isaac-lau-jun-xing-resume.pdf"
+              target="_blank"
+              rel="noopener"
+              data-i18n="contact.resume"
+            >下載履歷 PDF</a>
+          </div>
+          <div class="contact__footer">
+            <p>© <span data-current-year></span> Isaac Lau Jun Xing</p>
+            <div class="social-links" aria-label="社群連結" data-i18n-aria="contact.social">
+              <a class="pixel-action" href="https://www.facebook.com/isaaclaujx?locale=zh_TW" target="_blank" rel="noopener">Facebook</a>
+              <a class="pixel-action" href="https://www.threads.com/@junxing0613?hl=zh-tw" target="_blank" rel="noopener">Threads</a>
+            </div>
+          </div>
+          <p class="sr-only" aria-live="polite" data-contact-status></p>
+        </div>
+      </section>
+    </main>
+
+    <dialog
+      class="lightbox"
+      id="portfolio-lightbox"
+      aria-label="作品檢視器"
+      data-i18n-aria="lightbox.label"
+    >
+      <div class="lightbox__chrome">
+        <button
+          class="icon-button pixel-action"
+          type="button"
+          data-lightbox-close
+          data-i18n-aria="lightbox.close"
+        ><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="lightbox__stage">
+        <button
+          class="lightbox__arrow lightbox__arrow--previous pixel-action"
+          type="button"
+          data-lightbox-previous
+          data-i18n-aria="lightbox.previous"
+        ><span aria-hidden="true">←</span></button>
+        <figure class="lightbox__figure">
+          <div class="lightbox__media">
+            <img data-lightbox-image src="" alt="">
+            <img data-lightbox-incoming src="" alt="" aria-hidden="true">
+          </div>
+          <figcaption>
+            <strong data-lightbox-title></strong>
+            <span data-lightbox-counter></span>
+          </figcaption>
+        </figure>
+        <button
+          class="lightbox__arrow lightbox__arrow--next pixel-action"
+          type="button"
+          data-lightbox-next
+          data-i18n-aria="lightbox.next"
+        ><span aria-hidden="true">→</span></button>
+      </div>
+      <div class="pixel-transition" id="pixel-transition" hidden aria-hidden="true"></div>
+    </dialog>
+  </body>
+</html>
